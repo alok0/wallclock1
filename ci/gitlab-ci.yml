@@ -1,4 +1,4 @@
-image: node:26.14
+image: node:26.15
 
 test-compile:
   stage: deploy
