@@ -26,29 +26,29 @@
     "wouter": "3.13.0"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "5.30.8",
+    "@eslint-react/eslint-plugin": "5.30.9",
     "@eslint/js": "10.0.1",
     "@mui/styled-engine": "9.6.0",
     "@prefresh/vite": "2.4.12",
     "@tsconfig/strictest": "2.0.9",
     "@tsconfig/vite-react": "8.1.2",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
-    "eslint": "10.16.0",
+    "@types/react": "19.3.4",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-promise": "7.3.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0",
+    "typescript-eslint": "8.76.0",
     "typescript-plugin-css-modules": "5.3.1",
-    "vite": "8.4.2"
+    "vite": "8.4.4"
   },
   "resolutions": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0"
   },
   "lint-staged": {
