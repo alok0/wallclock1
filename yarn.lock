@@ -4770,10 +4770,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sunrise-sunset-js@npm:3.3.1":
-  version: 3.3.1
-  resolution: "sunrise-sunset-js@npm:3.3.1"
-  checksum: 10c0/77ad7abeb48f58aab2aaf59c6d6eb8fb5090a03dd29dc338ae7689764d56a0ac4d16d6f41ed574591a5d1ecaf0f8b5b2b6f0a43b46769dec614047c100af409d
+"sunrise-sunset-js@npm:4.0.0":
+  version: 4.0.0
+  resolution: "sunrise-sunset-js@npm:4.0.0"
+  checksum: 10c0/821e54c911f87fc7461f56988c22dfbada66cbfde2c7c6628873ca3d0b11e99c3993a2b2d2fd161f33abf5bca0995783ad8ede3a39d3e6db06882df372f58ad1
   languageName: node
   linkType: hard
 
@@ -5124,7 +5124,7 @@ __metadata:
     preact: "npm:11.3.0"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
-    sunrise-sunset-js: "npm:3.3.1"
+    sunrise-sunset-js: "npm:4.0.0"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.76.0"
     typescript-plugin-css-modules: "npm:5.3.1"
