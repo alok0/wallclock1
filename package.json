@@ -21,12 +21,12 @@
     "lean-qr": "2.7.4",
     "preact": "11.3.0",
     "react": "19.3.1",
-    "sunrise-sunset-js": "3.3.1",
+    "sunrise-sunset-js": "3.3.2",
     "usehooks-ts": "3.1.1",
     "wouter": "3.13.0"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "5.30.9",
+    "@eslint-react/eslint-plugin": "5.30.10",
     "@eslint/js": "10.0.1",
     "@mui/styled-engine": "9.6.0",
     "@prefresh/vite": "2.4.12",
@@ -40,12 +40,12 @@
     "eslint-plugin-promise": "7.3.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.77.0",
     "typescript-plugin-css-modules": "5.3.1",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "resolutions": {
     "@types/react": "19.3.4",
